@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhatti Corporation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading">
+    <h1 class="neon">🦅 Welcome to Bhatti Corporation 🦅</h1>
+  </div>
+
+  <!-- Main App -->
+  <div id="app" style="display:none;">
+    <header>
+      <h1 class="neon">Bhatti Corporation 🦅</h1>
+      <input type="text" id="searchBar" placeholder="🔍 Search products..." onkeyup="searchProducts()">
+      <div class="mode-buttons">
+        <button onclick="showUserMode()">User Mode</button>
+        <button onclick="showAdminLogin()">Admin Mode</button>
+      </div>
+    </header>
+
+    <!-- User Cart -->
+    <div id="cartPanel" style="display:none;">
+      <h2>🛒 Your Cart</h2>
+      <div id="cartList"></div>
+      <p>Total Items: <span id="cartCount">0</span></p>
+      <button onclick="clearCart()">🗑 Clear Cart</button>
+    </div>
+
+    <!-- Products List -->
+    <div id="productList"></div>
+
+    <!-- Admin Login -->
+    <div id="adminLogin" style="display:none;">
+      <h2>Admin Login</h2>
+      <input type="email" id="adminEmail" placeholder="Email">
+      <input type="password" id="adminPassword" placeholder="Password">
+      <button onclick="loginAdmin()">Login</button>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="adminPanel" style="display:none;">
+      <h2>Admin Panel ➕</h2>
+      <input type="text" id="productName" placeholder="Product Name">
+      <input type="file" id="productImage" accept="image/*">
+      <button onclick="addProduct()">Add Product ➕</button>
+      <h3>Manage Products</h3>
+      <div id="adminProductList"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
